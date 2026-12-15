@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ImpactCast · AI impact-based weather advisories for Pakistan</title>
+  <meta name="claude:search" content="ImpactCast is an AI-based data science tool that turns weather forecasts into personalised impact-based advisories for commuters, logistics fleets, farmers, construction sites and outdoor events in Pakistan. Users pick a city and profile, see a 72-hour hazard timeline, risk levels, ranked options with expected costs, and an English and Urdu alert, plus a machine-learning bias-correction lab. Clean teal and white dashboard, similar to a weather risk console." />
+  <meta name="description" content="Turn weather forecasts into personalised, actionable advice: hazard × exposure × vulnerability → risk → action, with ML bias correction and an AI advisory writer." />
+  <meta name="theme-color" content="#0b6e6e" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#advisor" aria-label="ImpactCast home">
+      <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#d9443a" stroke-width="2.4"/><circle cx="16" cy="16" r="9.5" fill="none" stroke="#f08a3c" stroke-width="2.4"/><circle cx="16" cy="16" r="5" fill="#0b6e6e"/></svg>
+      <span><b>ImpactCast</b><small>Impact-based weather advisories · Pakistan</small></span>
+    </a>
+    <nav id="nav">
+      <a href="#advisor" data-page="advisor">Advisor</a>
+      <a href="#lab" data-page="lab">Model Lab</a>
+      <a href="#method" data-page="method">Method</a>
+      <a href="#settings" data-page="settings">Settings</a>
+    </nav>
+    <div class="top-right">
+      <span class="src-pill" id="srcPill"></span>
+      <button class="icon" id="themeBtn" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </header>
+  <main id="app"></main>
+  <div class="modal" id="modal" hidden></div>
+  <div class="toast" id="toast" hidden></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

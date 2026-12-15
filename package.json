@@ -1,0 +1,13 @@
+{
+  "name": "impactcast",
+  "version": "1.0.0",
+  "description": "AI-based impact-based weather advisory tool for Pakistan: hazard × exposure × vulnerability → risk → action, with ML bias correction and an LLM advisory writer.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs 5174",
+    "test": "node tests/engine.test.mjs && node tests/mos.test.mjs"
+  },
+  "keywords": ["weather", "impact-based-forecasting", "pakistan", "data-science", "machine-learning", "llm", "open-meteo", "risk"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
