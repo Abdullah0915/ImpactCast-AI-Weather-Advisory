@@ -1,5 +1,7 @@
 # ImpactCast: AI impact-based weather advisories for Pakistan
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-0b6e6e?style=for-the-badge)](https://abdullah0915.github.io/ImpactCast-AI-Weather-Advisory/) ![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge) ![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-no%20build%20step-f7df1e?style=for-the-badge&logo=javascript&logoColor=black) ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=for-the-badge)
+
 **ImpactCast** is an AI-based data science tool that turns weather forecasts into **personalised, actionable advice**. A normal forecast tells you *"9 mm of rain at 8 am"*. ImpactCast instead tells a motorbike commuter in Lahore *"Leave at 07:30 and avoid the Canal Road underpass"*, tells a farmer in Multan to *"Move spraying to tomorrow at 06:00"*, and writes that advice in **English and Urdu**.
 
 It follows the WMO approach to impact-based forecasting: **risk = hazard × exposure × vulnerability → action**.
@@ -47,8 +49,8 @@ Run it yourself in the Model Lab with *Training data → Open-Meteo archive*.
 ### Run locally
 
 ```bash
-git clone https://github.com/<your-username>/impactcast.git
-cd impactcast
+git clone https://github.com/Abdullah0915/ImpactCast-AI-Weather-Advisory.git
+cd ImpactCast-AI-Weather-Advisory
 npm start            # → http://localhost:5174
 ```
 
@@ -68,8 +70,11 @@ npm test
 ### Connect an LLM (optional)
 Open **Settings**, tick *Use an LLM*, pick a preset (e.g. **Ollama (local)** with `gemma3:4b`) and press *Test connection*. For local Ollama, start it with `OLLAMA_ORIGINS=* ollama serve` so the browser may call it. Keys are kept only in your browser's `localStorage`.
 
+### Quick start on Windows
+Download or clone the repo and double-click **`START.bat`**. It serves the app with Node.js (or Python if Node is not installed) and opens **http://localhost:5174** in your browser.
+
 ### Deploy (GitHub Pages)
-**Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`**. The site is fully static and is served at `https://<your-username>.github.io/impactcast/`.
+**Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`**. The site is fully static and is served at `https://abdullah0915.github.io/ImpactCast-AI-Weather-Advisory/`.
 
 ---
 
